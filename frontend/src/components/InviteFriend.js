@@ -1,0 +1,1 @@
+// InviteFriend component
